@@ -1,0 +1,18 @@
+{
+  "id": "space_male",
+  "class": "space",
+  "gender": "male",
+  "name_zh": "林澈",
+  "stats": {"hp": 420, "mana": 120, "mana_regen": 6, "attack": 26, "speed": 9.5},
+  "colors": {"primary": "#8b5cf6", "hair": "#7c3aed", "outfit": "#1e1b4b"},
+  "signature_item": "空间门环",
+  "skills": [
+    {"slot": "basic", "name_zh": "空间斩", "mana_cost": 0, "cooldown_ms": 450, "shape": "sector", "range": 3.7, "half_angle_deg": 62},
+    {"slot": "dash", "name_zh": "闪现", "mana_cost": 8, "cooldown_ms": 2500, "shape": "self"},
+    {"slot": "skill1", "name_zh": "瞬移背刺", "mana_cost": 20, "cooldown_ms": 6000, "shape": "front_target"},
+    {"slot": "skill2", "name_zh": "空间裂隙", "mana_cost": 30, "cooldown_ms": 9000, "shape": "sector"},
+    {"slot": "ultimate", "name_zh": "空间崩塌", "mana_cost": 80, "cooldown_ms": 30000, "shape": "aoe"}
+  ],
+  "portrait": "portraits/space_male.jpg",
+  "model": {"height_heads": 6.5, "hair_style": "spiky", "outfit_style": "scarf_jacket"}
+}
